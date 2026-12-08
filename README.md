@@ -8,7 +8,7 @@ var sheludyakov = Developer{
         Name:     "Pavel Sheludyakov",
         Role:     "Backend Developer",
         Status:   "Open to work",
-        Studying: "CS at university (part-time, 4rd year)",
+        Studying: "CS at university (4rd year)",
         Focus:    "Go · Microservices · Distributed Systems",
     },
     Bio: strings.Join([]string{
