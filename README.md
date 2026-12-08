@@ -14,7 +14,7 @@ var sheludyakov = Developer{
     Bio: strings.Join([]string{
         "Worked as Android Developer @ Areal (2y7m) and Tensor.",
         "Now transitioning to Go backend.",
-        "Interested in Highload, SRE, Linux, k8s.",
+        "Interested in Highload, SRE, Linux, Docker.",
     }, " "),
     Backend:  []string{"Go", "gRPC", "REST", "Echo", "JWT", "Microservices", "Clean Architecture", "DDD"},
     Database: []string{"PostgreSQL", "SQLite"},
